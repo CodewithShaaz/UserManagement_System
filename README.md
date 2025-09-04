@@ -2,6 +2,12 @@
 
 A full-stack web application for managing user data with a clean, responsive interface. Built with React.js frontend and Node.js/Express backend, connected to MongoDB database.
 
+## 📺 Demo
+
+![User Management Dashboard Demo](Overview/UserManagement.gif)
+
+*Live demonstration of the User Management Dashboard showcasing all key features*
+
 ## 🚀 Features
 
 ### Frontend (React.js)
